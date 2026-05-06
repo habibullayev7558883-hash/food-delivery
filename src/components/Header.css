@@ -1,0 +1,14 @@
+
+
+.header__wrapper{
+    display: flex;
+    align-items: center;
+    margin-top: 24px;
+}
+
+.header__list{
+    margin-left: auto;
+    display: flex;
+    align-items: center;
+    gap: 48px;
+}

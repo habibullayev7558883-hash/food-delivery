@@ -1,0 +1,106 @@
+.footer{
+    padding-top: 48px;padding-bottom: 48px;
+    background-color: #3F4255;
+    margin-top: 72px;
+}
+
+.box1{
+    width: 296px;
+}
+
+.box1__box{
+    display: flex;
+    gap: 9px;
+    margin-top: 48px;
+}
+
+.footer__hr{
+    margin-top: 48px;
+}
+
+.footer__wrapper{
+    display: flex;
+    align-items: center;
+}
+
+.box2{
+    margin-left: 184px;
+}
+
+.box3{
+    margin-left: 83px;
+}
+
+.box4{
+    margin-left: 90px;
+}
+
+.footer__title{
+    font-family: Poppins;
+font-weight: 600;
+font-size: 24px;
+leading-trim: NONE;
+line-height: 32px;
+letter-spacing: 0%;
+vertical-align: middle;
+color: #FFFFFF;
+}
+
+.footer__item{
+    font-family: Martel Sans;
+font-weight: 700;
+font-size: 16px;
+leading-trim: NONE;
+line-height: 20px;
+letter-spacing: 0.5px;
+vertical-align: middle;
+color: #D4D7E5;
+}
+
+.footer__cover{
+    display: flex;
+    align-items: center;
+}
+
+.footer__list{
+    display: flex;
+    flex-direction: column;
+}
+
+.footer__bottom{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 97px;
+}
+
+.bottom__box1{
+    display: flex;
+    gap: 24px;
+}
+
+.bottom__box2{
+    display: flex;
+    gap: 60px;
+}
+
+.bottom__desc{
+    font-family: Martel Sans;
+font-weight: 800;
+font-size: 12px;
+leading-trim: NONE;
+line-height: 16px;
+letter-spacing: 0px;
+vertical-align: middle;
+color: #FFFFFF;
+}
+
+.bottom__link{
+    font-family: Martel Sans;
+font-weight: 400;
+font-size: 12px;
+leading-trim: NONE;
+line-height: 16px;
+letter-spacing: 0px;
+vertical-align: middle;
+color: #FFFFFF;
+}
